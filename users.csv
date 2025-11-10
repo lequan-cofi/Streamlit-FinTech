@@ -1,0 +1,4 @@
+﻿user_id,name,phone,pin,balance
+A,Người dùng A,0900000001,123456,150000
+B,Người dùng B,0900000002,654321,250000
+C,Người dùng C,0900000003,111111,100000

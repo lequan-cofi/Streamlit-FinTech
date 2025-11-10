@@ -1,0 +1,7 @@
+streamlit>=1.38
+pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.4
+statsmodels>=0.14
+prophet>=1.1.5
+cmdstanpy==1.2.4
